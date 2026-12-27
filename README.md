@@ -29,7 +29,7 @@
 4. `dist` 폴더 선택
 
 ### Chrome 웹 스토어
-- [Chrome Web Store에서 설치](#) (출시 후 링크 업데이트)
+- [Chrome Web Store에서 설치](https://chromewebstore.google.com/detail/n-styler/lahaddcehgljnoofhmiifdkgngkephcf)
 
 ## 사용 방법
 

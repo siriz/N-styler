@@ -29,7 +29,7 @@
 4. `dist` フォルダを選択
 
 ### Chrome ウェブストア
-- [Chrome ウェブストアからインストール](#) (リリース後にリンクを更新予定)
+- [Chrome ウェブストアからインストール](https://chromewebstore.google.com/detail/n-styler/lahaddcehgljnoofhmiifdkgngkephcf)
 
 ## 使用方法
 

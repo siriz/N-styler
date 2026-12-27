@@ -29,7 +29,7 @@ A Chrome extension that allows you to apply custom CSS and JavaScript into web p
 4. Select the `dist` folder
 
 ### Chrome Web Store
-- [Install from Chrome Web Store](#) (Link will be updated after release)
+- [Install from Chrome Web Store](https://chromewebstore.google.com/detail/n-styler/lahaddcehgljnoofhmiifdkgngkephcf)
 
 ## Usage
 
